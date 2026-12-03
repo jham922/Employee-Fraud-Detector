@@ -1,6 +1,6 @@
 # Project status — Employee-Fraud-Detector
 
-_Maintained jointly. Last updated 2026-12-02 by the Hermes assistant._
+_Maintained jointly. Last updated 2026-12-03 by the Hermes assistant._
 _Read `docs/CHANGES.md` for the running log; append a line there after any session._
 
 ## 6. Employee-Fraud-Detector
