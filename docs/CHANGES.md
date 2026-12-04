@@ -64,3 +64,4 @@ Newest last. One line per session, prefixed with who did it.
 - 2026-12-01 — Hermes: updated `docs/PROJECT-STATUS.md`.
 - 2026-12-02 — Hermes: updated `docs/PROJECT-STATUS.md`.
 - 2026-12-03 — Hermes: updated `docs/PROJECT-STATUS.md`.
+- 2026-12-04 — Hermes: updated `docs/PROJECT-STATUS.md`.
